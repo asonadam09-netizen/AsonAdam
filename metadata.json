@@ -1,0 +1,8 @@
+{
+  "name": "Arabi-09",
+  "description": "مساعد دراسي ذكي يحلل الصور ولديه مراسلة خاصة ويتحدث ايضا بالدارجة المغربية",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
